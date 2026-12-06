@@ -72,6 +72,12 @@ I build web apps with **React, Node.js, and PostgreSQL** and use Python to bring
 </p>
 
 <p align="center">
+  <a href="https://leetcode.com/u/Shw8abhSingh/">
+    <img width="680" src="https://leetcard.jacoblin.cool/Shw8abhSingh?font=JetBrains%20Mono&amp;ext=heatmap&amp;colors=000000,30363D,00B7FF,76FF03,FFA116,2CBB5D,FFC01E,EF4743" alt="Shw8abhSingh's LeetCode stats by difficulty and 52-week submission heatmap" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/ShwetabhS9gh#contributions">
     <img width="760" src="https://ghchart.rshah.org/2f81f7/ShwetabhS9gh" alt="Shwetabh Singh's GitHub contribution calendar" />
   </a>
@@ -91,4 +97,7 @@ I build web apps with **React, Node.js, and PostgreSQL** and use Python to bring
   <a href="https://linkedin.com/in/shw8abhsingh"><img src="https://img.shields.io/badge/LinkedIn-76FF03?style=flat-square" alt="LinkedIn" /></a>
   <a href="https://github.com/ShwetabhS9gh"><img src="https://img.shields.io/badge/GitHub-76FF03?style=flat-square&amp;logo=github&amp;logoColor=000000" alt="GitHub" /></a>
   <a href="https://codolio.com/profile/Hishwetabh"><img src="https://img.shields.io/badge/Codolio-76FF03?style=flat-square" alt="Codolio" /></a>
+  <a href="https://leetcode.com/u/Shw8abhSingh/"><img src="https://img.shields.io/badge/LeetCode-76FF03?style=flat-square&amp;logo=leetcode&amp;logoColor=000000" alt="LeetCode" /></a>
+  <a href="https://www.instagram.com/shw8abh/"><img src="https://img.shields.io/badge/Instagram-76FF03?style=flat-square&amp;logo=instagram&amp;logoColor=000000" alt="Instagram" /></a>
+  <a href="https://x.com/shw8abh"><img src="https://img.shields.io/badge/X-76FF03?style=flat-square&amp;logo=x&amp;logoColor=000000" alt="X" /></a>
 </p>
