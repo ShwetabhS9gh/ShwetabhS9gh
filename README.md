@@ -7,15 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/shw8abhsingh">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
-  </a>
-  <a href="https://codolio.com/profile/Hishwetabh">
-    <img src="https://img.shields.io/badge/Codolio-6D28D9?style=for-the-badge" alt="Codolio" />
-  </a>
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=ShwetabhS9gh&amp;label=Profile+visits&amp;color=76ff03&amp;style=flat-square" alt="Profile visits" />
 </p>
 
@@ -69,7 +60,16 @@ I build web apps with **React, Node.js, and PostgreSQL** and use Python to bring
 
 ---
 
-## 📊 GitHub & Coding Activity
+<h2 align="center">📊 <code>github_stats.exe</code></h2>
+
+<p align="center">
+  <img width="36%" valign="middle" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=ShwetabhS9gh&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=000000&amp;title_color=76FF03&amp;text_color=F0F6FC" alt="Most used languages across Shwetabh Singh's GitHub repositories" />
+  <img width="50%" valign="middle" src="https://streak-stats.demolab.com?user=ShwetabhS9gh&amp;hide_border=true&amp;background=000000&amp;stroke=30363D&amp;ring=76FF03&amp;fire=76FF03&amp;currStreakNum=00B7FF&amp;sideNums=76FF03&amp;currStreakLabel=00B7FF&amp;sideLabels=76FF03&amp;dates=F0F6FC" alt="GitHub contributions, current streak, and longest streak" />
+</p>
+
+<p align="center">
+  <img width="52%" src="https://github-readme-stats-fast.vercel.app/api?username=ShwetabhS9gh&amp;show_icons=true&amp;hide_border=true&amp;bg_color=000000&amp;title_color=76FF03&amp;icon_color=00B7FF&amp;text_color=F0F6FC&amp;ring_color=76FF03" alt="Shwetabh Singh's GitHub stats for stars, commits, pull requests, and issues" />
+</p>
 
 <p align="center">
   <a href="https://github.com/ShwetabhS9gh#contributions">
@@ -81,4 +81,14 @@ I build web apps with **React, Node.js, and PostgreSQL** and use Python to bring
   <strong>250+ DSA problems solved across platforms · CodeChef 2★</strong>
   <br />
   <a href="https://codolio.com/profile/Hishwetabh">View my coding profiles on Codolio →</a>
+</p>
+
+---
+
+<h2 align="center"><code>&gt; ./connect.sh</code></h2>
+
+<p align="center">
+  <a href="https://linkedin.com/in/shw8abhsingh"><img src="https://img.shields.io/badge/LinkedIn-76FF03?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://github.com/ShwetabhS9gh"><img src="https://img.shields.io/badge/GitHub-76FF03?style=flat-square&amp;logo=github&amp;logoColor=000000" alt="GitHub" /></a>
+  <a href="https://codolio.com/profile/Hishwetabh"><img src="https://img.shields.io/badge/Codolio-76FF03?style=flat-square" alt="Codolio" /></a>
 </p>
